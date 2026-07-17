@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./bootstrap/bootstrap.css">
+</head>
+
+<body>
+    <div class="form-control w-50 p-2 mt-3">
+        <h3 class="text-center">Japa Savings Checker</h3>
+        <label for="price" class="d-block">Enter your Curent savings</label>
+        <input type="text" id="currentSavings" class="p-2 w-50 mb-3"> <br>
+        <label for="price" class="d-block">Enter your Monthly savings</label>
+        <input type="text" id="monthlySavings" class="p-2 w-50 mb-3"> <br>
+        <select name="" id="country">
+            <option value="Canada">Canada</option>
+            <option value="United State">United State</option>
+        </select>
+
+        <button onclick="check()" class="w-25 p-2 bg-primary d-block">Check Plan</button>
+         <h3>Result</h3>
+         <div id="result"></div>
+    </div>
+</body>
+<script src="./script.js"></script>
+</html>
